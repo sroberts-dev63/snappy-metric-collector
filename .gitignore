@@ -1,0 +1,13 @@
+# sroberts-dev63 local ignores (8d8db6)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.ruff_cache/
+.coverage
+.mypy_cache/
