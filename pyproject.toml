@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snappy-metric-collector"
+version = "0.2.5"
+description = "Lightweight Python CLI utility (8d8db6) for metric collector with clean stdout formatting."
+authors = [{ name = "sroberts-dev63" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+metric-collector = "metric_collector.cli:main"
